@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    transition: .7s;
+    
+}
+body{
+    background-color: rgba(105, 105, 105, 0.294);
+
+    
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    background-color: rgb(79, 9, 145);
+    /* overflow: hidden; */
+
+}
+nav ul li{   
+    /* float: left; */
+    margin: auto;
+
+}
+nav ul li a{
+    color: rgb(239, 209, 12);
+    padding: 10px 18px;
+    display: inline-block;
+    text-decoration: none;
+    
+    font-size: xx-large;
+
+
+}
+nav ul li a:hover{
+     background-color: rgb(145, 130, 130);
+    transition: .7s ease; 
+    border-radius: 50px; 
+    /* color: white;
+    border-bottom: 5px solid rgb(0, 0, 0); */
+}
+
+.title{
+   width: 130px;
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+    font-size: xx-large;
+}
+.contant{
+    /* width: 2000; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+.text{
+    min-width: 500px;
+    max-width: 800px;
+    padding: 20px;
+    box-sizing: border-box;
+    line-height: 50px;
+    color: rgb(98, 85, 46);
+
+    font-size: xx-large;
+    text-align: justify;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+    text-shadow: 0 2px 5px rgb(93, 129, 160);
+    text-align: center;
+
+
+
+    
+}
+.imag{
+    width: 50%;
+}
+@media (max-width: 900px) {
+  .contant {
+    display: inline-block;
+    width: 100%;
+  }
+
+  .imag {
+    width:400px;
+    display: flex;
+    margin: auto;
+    
+  }
+  .text{
+    min-width: 200px;
+    /* margin: 0 50px; */
+    align-items: left;
+  }
+}
